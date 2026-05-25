@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeutralX | Premium Discord Services & Influencer Marketing Agency</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Global Reset & Deep Shadowy Dark Theme */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    }
+
+    body {
+      background-color: #050506; /* Solid Pitch Dark */
+      color: #cccccc; 
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #050506;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #101524; 
+      border: 1px solid #1c253d;
+      border-radius: 4px;
+    }
+
+    /* VIBRANT BLUE PAINT & SHADOW GLOW EFFECTS */
+    .shadow-glow-1 {
+      position: fixed;
+      top: -10%;
+      left: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0, 82, 254, 0.12) 0%, rgba(0, 242, 254, 0.02) 70%, transparent 100%);
+      filter: blur(120px);
+      z-index: -1;
+    }
+
+    .shadow-glow-2 {
+      position: fixed;
+      bottom: -10%;
+      right: -5%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(0, 50, 180, 0.08) 0%, transparent 80%);
+      filter: blur(150px);
+      z-index: -1;
+    }
+
+    /* Dark Minimalist Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      background: rgba(5, 5, 6, 0.9);
+      border-bottom: 1px solid rgba(0, 122, 255, 0.05);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.95); 
+      backdrop-filter: blur(15px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+
+    .logo span {
+      color: #dc3545; /* Crimson X highlight from the logo */
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: #88888c;
+      transition: 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 10px rgba(0, 122, 255, 0.6);
+    }
+
+    /* Hero Branding Section with Paint Splatters Base */
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 8%;
+      background: 
+        radial-gradient(circle at 50% 40%, rgba(0, 90, 255, 0.05) 0%, transparent 60%),
+        radial-gradient(circle at 30% 60%, rgba(0, 180, 255, 0.02) 0%, transparent 40%),
+        #050506;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.01);
+    }
+
+    /* BANNER BOX LAYOUT (Positioned ABOVE the title) */
+    .hero-banner-container {
+      width: 100%;
+      max-width: 650px;
+      margin-bottom: 30px;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 
+        0 20px 50px rgba(0, 0, 0, 0.9),
+        0 0 30px rgba(0, 122, 255, 0.1); 
+      border: 1px solid rgba(0, 122, 255, 0.15);
+      transition: 0.4s ease;
+    }
+
+    .hero-banner-container:hover {
+      transform: scale(1.02);
+      border-color: rgba(0, 122, 255, 0.3);
+    }
+
+    .hero-banner-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero h1 {
+      font-size: 76px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      color: #ffffff;
+      margin-bottom: 18px;
+      text-shadow: 0 15px 35px rgba(0, 0, 0, 0.95);
+    }
+
+    .hero h1 span {
+      color: #dc3545;
+    }
+
+    .hero p {
+      font-size: 21px;
+      color: #8a8a93;
+      max-width: 750px;
+      margin-bottom: 40px;
+      line-height: 1.6;
+      text-shadow: 0 5px 15px rgba(0, 0, 0, 0.8);
+    }
+
+    /* Premium Redirect Button */
+    .join-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 45px;
+      background-color: #ffffff; 
+      color: #050506;
+      font-weight: 700;
+      font-size: 16px;
+      border-radius: 6px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+      transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+    .join-btn:hover {
+      background-color: #0052fe; 
+      color: #ffffff;
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0, 82, 254, 0.35);
+    }
+
+    /* Main Container Blocks */
+    .section-container {
+      padding: 100px 8%;
+      max-width: 1250px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 34px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 45px;
+      text-shadow: 0 10px 20px rgba(0,0,0,0.8);
+      position: relative;
+    }
+
+    /* ULTRA SHADOWY ABOUT SECTION */
+    .about-section {
+      background: linear-gradient(145deg, #07090f, #050507); 
+      border: 1px solid rgba(0, 122, 255, 0.03);
+      border-radius: 14px;
+      padding: 55px;
+      box-shadow: 
+        0 35px 70px rgba(0, 0, 0, 0.9), 
+        inset 0 1px 2px rgba(255, 255, 255, 0.02);
+    }
+
+    .about-text {
+      font-size: 19px;
+      line-height: 1.9;
+      color: #a5a5a9;
+    }
+
+    /* ULTRA SHADOWY SERVICES GRID */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 35px;
+    }
+
+    .service-card {
+      background: linear-gradient(145deg, #07080d, #040507);
+      border: 1px solid rgba(255, 255, 255, 0.005);
+      border-radius: 14px;
+      padding: 45px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9);
+      transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+    .service-card:hover {
+      border-color: rgba(0, 122, 255, 0.25); 
+      transform: translateY(-6px);
+      box-shadow: 
+        0 35px 65px rgba(0, 0, 0, 0.95),
+        0 10px 30px rgba(0, 122, 255, 0.08);
+    }
+
+    .service-icon {
+      font-size: 26px;
+      color: #ffffff;
+      background-color: #0c0e14;
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      margin-bottom: 28px;
+      border: 1px solid rgba(0, 122, 255, 0.08);
+    }
+
+    .service-card h3 {
+      font-size: 23px;
+      color: #ffffff;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #7d7d82;
+    }
+
+    .freelance-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .tag {
+      background: rgba(0, 122, 255, 0.1);
+      border: 1px solid rgba(0, 122, 255, 0.2);
+      color: #0088ff;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 50px;
+    }
+
+    /* UNIVERSAL AGENCY PERFORMANCE SECTION (NON-INFLUENCER ONLY) */
+    .metrics-bg {
+      background-color: #020204;
+      border-top: 1px solid rgba(0, 122, 255, 0.01);
+      border-bottom: 1px solid rgba(0, 122, 255, 0.01);
+    }
+
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .metric-item {
+      background: rgba(0, 0, 0, 0.4);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: inset 0 0 25px rgba(0,0,0,0.8);
+      border: 1px solid rgba(255,255,255,0.005);
+    }
+
+    .metric-item h4 {
+      font-size: 18px;
+      color: #ffffff;
+      margin-bottom: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .metric-item p {
+      font-size: 15px;
+      color: #6a6a6e;
+      line-height: 1.6;
+    }
+
+    /* Heavy Shadowy Footer Section */
+    footer {
+      background-color: #050506;
+      padding: 70px 8% 45px;
+      border-top: 1px solid rgba(255, 255, 255, 0.01);
+      box-shadow: 0 -20px 50px rgba(0,0,0,0.95);
+    }
+
+    .footer-content {
+      max-width: 1250px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: #444446;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-socials a {
+      color: #666669;
+      font-size: 19px;
+      transition: 0.3s;
+    }
+
+    .footer-socials a:hover {
+      color: #007aff;
+      text-shadow: 0 0 10px rgba(0,122,255,0.5);
+    }
+
+    /* Responsive Logic */
+    @media (max-width: 868px) {
+      nav { padding: 20px 5%; }
+      .nav-links { display: none; }
+      .hero h1 { font-size: 52px; }
+      .hero p { font-size: 17px; }
+      .hero-banner-container { max-width: 90%; }
+      .section-container { padding: 70px 5%; }
+      .about-section { padding: 35px; }
+      .metrics-row { grid-template-columns: 1fr; gap: 25px; }
+      .footer-content { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="shadow-glow-1"></div>
+  <div class="shadow-glow-2"></div>
+
+  <nav>
+    <div class="logo">Neutral<span>X</span></div>
+    <div class="nav-links">
+      <a href="#about">About Agency</a>
+      <a href="#services">About Services</a>
+      <a href="#metrics">Agency Core</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    
+    <div class="hero-banner-container">
+      <img src="banner.png" alt="NeutralX Banner Showcase">
+    </div>
+
+    <h1>Neutral<span>X</span></h1>
+    <p>Where Ideas Evolve Beyond Expectations. An all-in-one Discord powerhouse delivering professional management, high-impact marketing, and elite creative multimedia freelance scaling.</p>
+    
+    <a href="https://discord.gg/Q6C3VrAatJ" target="_blank" class="join-btn">
+      Join NeutralX <i class="fa-solid fa-arrow-right-long"></i>
+    </a>
+  </section>
+
+  <section id="about" class="section-container">
+    <h2 class="section-title">About NeutralX</h2>
+    <div class="about-section">
+      <p class="about-text">
+        NeutralX is a premium operational network specializing in complete Discord ecosystem growth. From configuring robust server setups to organizing viral influencer outreach campaigns and developing ultra-premium graphic assets, we act as the definitive backend execution squad for creators, gaming hubs, and modern brands looking to dominate digital environments.
+      </p>
+    </div>
+  </section>
+
+  <section id="services" class="section-container">
+    <h2 class="section-title">About Services</h2>
+    <div class="services-grid">
+      
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+        <h3>Server Dev & Management</h3>
+        <p>A-Z professional Discord deployment. Setting up intricate backend security layers, building system automation, configuring custom advanced bots, and designing long-term community retention frameworks.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+        <h3>Influencer Marketing</h3>
+        <p>Connecting digital projects with elite high-reach content creators. We blueprint viral roadmap distributions, establish secure brand sponsorship pipelines, and manage scalable organic conversions.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+        <h3>Freelance Creative Services</h3>
+        <p> We Provide Specilize Freelance Services Such as Thumbnail Designing, Banner Making, Logo Making, Script Writing, Video Editing etc.</p>
+      </div> 
